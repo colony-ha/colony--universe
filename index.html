@@ -36,7 +36,7 @@
     .shell{width:min(1160px,calc(100% - 44px));margin:auto}
     .topbar{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.07)}
     .brand{display:flex;align-items:center;gap:12px;font:800 19px Orbitron,sans-serif;letter-spacing:2px}
-    .brand-mark{width:38px;height:38px;border:1px solid var(--red);border-radius:12px;display:grid;place-items:center;color:#fff;font:800 21px Orbitron,sans-serif;background:linear-gradient(145deg,rgba(255,35,72,.22),rgba(255,35,72,.02));box-shadow:0 0 22px rgba(255,35,72,.18)}
+    .brand-mark{width:42px;height:42px;display:block;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 0 12px rgba(255,35,72,.18))}
     .brand span:last-child{color:var(--red)}
     nav{display:flex;align-items:center;gap:30px;color:#c5cad4;font-size:13px;font-weight:600}
     nav a{transition:color .2s}nav a:hover{color:#fff}
@@ -99,7 +99,7 @@
 </head>
 <body>
   <header class="shell topbar">
-    <a class="brand" href="#" aria-label="COLONY UNIVERSE home"><span class="brand-mark">C</span><span>COLONY <span>UNIVERSE</span></span></a>
+    <a class="brand" href="#" aria-label="COLONY UNIVERSE home"><img class="brand-mark" src="https://raw.githubusercontent.com/colony-ha/colony--universe/main/55722BA5-9344-4A61-A0B4-8F40603A2A5F.png" alt="COLONY UNIVERSE logo"><span>COLONY <span>UNIVERSE</span></span></a>
     <nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a class="nav-cta" href="#projects">Explore universe ↗</a></nav>
   </header>
 
